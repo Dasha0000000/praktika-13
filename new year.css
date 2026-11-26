@@ -141,7 +141,7 @@ body {
 
 .container .box:nth-child(1):after {
 
-  background: linear-gradient(315deg, red, orange)
+  background: linear-gradient(315deg, #fd746c, #ff9068)
 
 }
 
@@ -152,7 +152,7 @@ body {
 
 .container .box:nth-child(2):after {
 
-  background: linear-gradient(315deg, purple, pink)
+  background: linear-gradient(315deg, #9796f0, #fbc7d4)
 
 }
 
